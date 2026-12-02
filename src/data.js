@@ -44,7 +44,7 @@ export const skills = [
   },
   {
     group: 'Banco de dados & Testes',
-    items: ['SQL', 'PostgreSQL', 'MongoDB', 'SQLite', 'H2', 'Room', 'JUnit', 'Vitest'],
+    items: ['PostgreSQL', 'MongoDB', 'JUnit', 'Vitest'],
   },
   {
     group: 'Ferramentas & Graduação',
