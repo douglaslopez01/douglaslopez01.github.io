@@ -44,11 +44,11 @@ export const skills = [
   },
   {
     group: 'Banco de dados & Testes',
-    items: ['SQL', 'SQLite', 'H2', 'Room', 'JUnit', 'Vitest'],
+    items: ['SQL', 'PostgreSQL', 'MongoDB', 'SQLite', 'H2', 'Room', 'JUnit', 'Vitest'],
   },
   {
     group: 'Ferramentas & Graduação',
-    items: ['Git & GitHub', 'Gradle', 'Linux (Ubuntu)', 'Android Studio', 'C# / .NET', 'Python'],
+    items: ['Git & GitHub', 'Maven', 'C# / .NET'],
   },
 ]
 
