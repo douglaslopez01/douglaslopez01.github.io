@@ -23,7 +23,7 @@ export const profile = {
 
 export const about = {
   paragraphs: [
-    'Sou técnico em Informática para Internet pelo IFMS e cursei parte da graduação em Sistemas de Informação na UFMS. Na vida acadêmica tive contato com Java, C# com .NET, Python e JavaScript — e foi no Java que me encontrei.',
+    'Sou técnico em Informática para Internet pelo IFMS e estou cursando Sistemas de Informação na UFMS. Na vida acadêmica tive contato com Java, C# com .NET, Python e JavaScript — e foi no Java que me encontrei.',
     'Hoje atuo como desenvolvedor freelancer: desenvolvi e entreguei um sistema de gestão para uma oficina mecânica, que está em uso no dia a dia do cliente. Antes da programação, trabalhei com estoque e logística (inclusive liderando equipe), o que me deu visão de negócio para entender o problema antes de escrever o código.',
   ],
   stats: [
@@ -121,7 +121,7 @@ export const experience = [
       'Liderança da equipe de estoque e organização das rotinas de recebimento e expedição — experiência que hoje me ajuda a entender os processos de quem usa os sistemas.',
   },
   {
-    period: '2021 — trancado',
+    period: '2021 — Em andamento',
     title: 'Bacharelado em Sistemas de Informação',
     place: 'UFMS — Campus do Pantanal (CPAN)',
     type: 'academico',
