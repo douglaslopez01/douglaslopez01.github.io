@@ -1,6 +1,14 @@
-node_modules
-dist
-.DS_Store
-*.log
+# saída do Maven (inclui o site gerado em target/site)
+target/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# configurações locais
 .claude/
 .env
+
+.DS_Store
+*.log

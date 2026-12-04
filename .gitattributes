@@ -1,0 +1,3 @@
+# o mvnw precisa de quebras de linha Unix para rodar no Linux (GitHub Actions)
+mvnw text eol=lf
+*.cmd text eol=crlf

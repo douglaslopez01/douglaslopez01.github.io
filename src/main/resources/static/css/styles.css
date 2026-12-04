@@ -1227,3 +1227,100 @@ h3 {
     scroll-behavior: auto;
   }
 }
+
+/* ============================================================
+   Acréscimos da versão gerada em Java
+   ============================================================ */
+
+/* Ícone do botão de tema: sol no escuro, lua no claro */
+[data-theme='dark'] .icon-moon,
+[data-theme='light'] .icon-sun {
+  display: none;
+}
+
+/* Card "Em aprendizado": ocupa a linha toda e tem visual de "em construção" */
+.skill-card--aprendendo {
+  grid-column: 1 / -1;
+  background: transparent;
+  border-style: dashed;
+  border-color: color-mix(in srgb, var(--secondary) 45%, transparent);
+}
+
+.skill-card--aprendendo h3::before {
+  background: var(--secondary);
+}
+
+.skill-card--aprendendo .chip {
+  background: transparent;
+  border-style: dashed;
+  border-color: color-mix(in srgb, var(--secondary) 45%, transparent);
+  color: var(--muted);
+}
+
+.skill-card__note {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--secondary);
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--secondary) 14%, transparent);
+}
+
+/* Cursos complementares */
+.courses {
+  max-width: 980px;
+  margin: 4rem auto 0;
+}
+
+.courses__title {
+  font-size: 1.4rem;
+  text-align: center;
+  margin-bottom: 1.6rem;
+}
+
+.courses__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.course {
+  padding: 1.2rem 1.3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  border-left: 3px solid var(--primary);
+}
+
+.course strong {
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.course span {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+/* Link "ver código" no rodapé */
+.footer a:not(.footer__top) {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: var(--primary);
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 980px) {
+  .courses__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .courses__grid {
+    grid-template-columns: 1fr;
+  }
+}
